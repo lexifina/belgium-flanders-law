@@ -1,0 +1,17 @@
+{
+ "corpus": "be/flanders/acts",
+ "path": "belgium/flanders/acts",
+ "acts": 148,
+ "future_branch": "toekomst",
+ "publisher": "Vlaamse Codex (Flemish Government)",
+ "name": "Flanders",
+ "code": "BE-VLG",
+ "language": "nl",
+ "coverage": "148 acts, 265 dated versions from 2006-06-01 to 2026-09-01",
+ "history": "in-force",
+ "history_from": "2006-06-01",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Vlaamse Codex (Flemish Government).",
+ "in_force_trailer": "In-force"
+}
